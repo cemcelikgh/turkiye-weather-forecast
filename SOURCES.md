@@ -2,7 +2,11 @@ react
 <br>react-dom
 <br>react-scripts
 <br>Jun 2024
-<br><https://create-react-app.dev/docs/getting-started>
+<br><https://create-react-app.dev/docs/getting-started/>
+
+netlify-cli
+<br>Dec 2026
+<br><https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/>
 
 Weather forecast REST API
 <br>Jun 2024
